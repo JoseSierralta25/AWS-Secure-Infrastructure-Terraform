@@ -12,3 +12,5 @@
 
 # Archivos de registro de errores
 *.log
+
+*.exe
