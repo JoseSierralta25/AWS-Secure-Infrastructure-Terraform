@@ -1,0 +1,14 @@
+# Archivos de configuración local de Terraform (Contienen tus llaves)
+.terraform/
+.terraform.lock.hcl
+
+# Archivos de "Estado" (El mapa de tu red, muy sensible)
+*.tfstate
+*.tfstate.*
+
+# Variables privadas (Donde podrías guardar contraseñas)
+*.tfvars
+*.tfvars.json
+
+# Archivos de registro de errores
+*.log
